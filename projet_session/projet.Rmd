@@ -103,8 +103,7 @@ Pour accéder à cette base de données, j’ai fait une recherche Google avec l
 J’ai d’abord exploré les données historiques disponibles depuis 1957 pour obtenir une vue d’ensemble. J’ai notamment relevé quelques données des années 1980 pour observer les premières évolutions. J'ai ensuite choisi de concentrer mon analyse sur la période 2020-2025 afin d'étudier plus précisément l'évolution récente des lancements et des émissions qui leur sont associées. Pour chaque année, j'ai relevé le nombre de lancements ainsi que les émissions de dioxyde de carbone (CO₂) et de carbone noir (BC) , exprimées en kilotonnes (kt). J'ai retenu ces deux polluants parce qu'ils contribuent au réchauffement de l'atmosphère, bien que leurs effets et leurs mécanismes soient différents. 
 J’ai consulté les informations de la plateforme et j’ai retranscrit manuellement les données retenues dans un tableau Excel, en organisant les informations par années. J’ai ensuite rajouté deux colonnes pour calculer les émissions moyennes de CO2 et de carbone noir par lancement. Ces calculs ont été réalisés en divisant les émissions annuelles de chaque polluant par le nombre de lancements correspondant.
 
-![Tableau de chiffres](images/chiffres.png)
-![Évolution du nombre de lancements spatiaux](images/.png)
+![Données recueillies](images/chiffres.png)
 
 ## Création des graphiques
 J'ai également utilisé Excel pour produire trois graphiques distincts représentant l'évolution du nombre de lancements, des émissions de CO₂ et des émissions de carbone noir. Cette première visualisation m'a permis d'observer les tendances de chaque indicateur. Toutefois, puisque les données ne sont pas exprimées dans les mêmes unités et ne présentent pas les mêmes ordres de grandeur, je me suis rendue compte que leur comparaison directe était difficile. 

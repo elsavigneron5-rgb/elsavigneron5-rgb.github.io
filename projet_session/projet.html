@@ -145,6 +145,11 @@ p {
   margin-bottom: 18px;
 }
 
+a:hover {
+  color: #B7C9D9;
+  text-decoration: underline;
+}
+
 </style>
 <section id="introduction" class="level1">
 <h1>Introduction</h1>
@@ -175,13 +180,16 @@ p {
 <h2 class="anchored" data-anchor-id="space-industry-emissions-tracker">Space Industry Emissions Tracker</h2>
 <p>Les données recueillies proviennent du Space Industry Emissions Tracker, accessible sur le site Orbital Emissions Tracker . Il s’agit d’une base de données développée par des chercheurs de l’University College London qui permet d’explorer les émissions produites par les lancements de fusées et par le retour des objets spatiaux dans l’atmosphère, ainsi que les différents types de polluants. Les données recueillies remontent jusqu’à 1957, l’année du lancement du premier satellite en orbite. L’objectif de cette collecte de données est d’identifier des émissions polluantes associées aux activités spatiales et de mieux comprendre les conséquences de leur développement sur l’environnement.</p>
 <p>Pour accéder à cette base de données, j’ai fait une recherche Google avec les mots clés « emissions tracker space » et je suis tombée dessus. Après avoir consulté les différentes fonctionnalités du site, je me suis dirigée vers la section « Launch Emissions Tracker », consacrée aux émissions produites par les lancements de fusées. J’ai d’abord exploré les données historiques disponibles depuis 1957 pour obtenir une vue d’ensemble. J’ai notamment relevé quelques données des années 1980 pour observer les premières évolutions. J’ai ensuite choisi de concentrer mon analyse sur la période 2020-2025 afin d’étudier plus précisément l’évolution récente des lancements et des émissions qui leur sont associées. Pour chaque année, j’ai relevé le nombre de lancements ainsi que les émissions de dioxyde de carbone (CO₂) et de carbone noir (BC) , exprimées en kilotonnes (kt). J’ai retenu ces deux polluants parce qu’ils contribuent au réchauffement de l’atmosphère, bien que leurs effets et leurs mécanismes soient différents. J’ai consulté les informations de la plateforme et j’ai retranscrit manuellement les données retenues dans un tableau Excel, en organisant les informations par années. J’ai ensuite rajouté deux colonnes pour calculer les émissions moyennes de CO2 et de carbone noir par lancement. Ces calculs ont été réalisés en divisant les émissions annuelles de chaque polluant par le nombre de lancements correspondant.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/chiffres.png" class="img-fluid figure-img"></p>
+<figcaption>Tableau de chiffres</figcaption>
+</figure>
+</div>
 </section>
 <section id="création-des-graphiques" class="level2">
 <h2 class="anchored" data-anchor-id="création-des-graphiques">Création des graphiques</h2>
 <p>J’ai également utilisé Excel pour produire trois graphiques distincts représentant l’évolution du nombre de lancements, des émissions de CO₂ et des émissions de carbone noir. Cette première visualisation m’a permis d’observer les tendances de chaque indicateur. Toutefois, puisque les données ne sont pas exprimées dans les mêmes unités et ne présentent pas les mêmes ordres de grandeur, je me suis rendue compte que leur comparaison directe était difficile. Ainsi, J’ai donc créé un quatrième graphique comparatif en transformant les valeurs des trois indicateurs en indices. Pour cela, j’ai fixé leur valeur de départ à 100 pour l’année 2020. Cette méthode m’a permis de comparer leur évolution relative jusqu’en 2025.</p>
-</section>
-<section id="visualisations" class="level2">
-<h2 class="anchored" data-anchor-id="visualisations">Visualisations</h2>
 </section>
 </section>
 <section id="analyse-des-résultats" class="level1">
