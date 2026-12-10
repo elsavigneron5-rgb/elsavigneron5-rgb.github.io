@@ -167,6 +167,16 @@ a:hover {
   cursor: zoom-out;
 }
 
+/* Taille des images */
+.main-container img {
+  display: block;
+  width: 65%;
+  margin: 0 auto;
+}
+.caption {
+  text-align: center;
+}
+
 </style>
 
 # Introduction
