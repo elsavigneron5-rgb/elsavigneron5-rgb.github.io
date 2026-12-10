@@ -118,7 +118,7 @@ a:hover {
   margin: 15px 0 30px;
   border-radius: 8px;
   background-image: linear-gradient(rgba(16,28,44,0.1), rgba(16,28,44,0.9)),
-    url("Images/.jpg");
+    url("Images/banniere.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -142,6 +142,29 @@ a:hover {
     width: 100% !important;
     margin: 0;
   }
+}
+
+/* Images agrandissables */
+.main-container img {
+  max-width: 100%;
+  cursor: zoom-in;
+}
+#visionneuse {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(16,28,44,0.96);
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-out;
+}
+#visionneuse.ouverte { display: flex; }
+#visionneuse img {
+  width: 95vw;
+  height: 92vh;
+  object-fit: contain;
+  cursor: zoom-out;
 }
 
 </style>
@@ -238,3 +261,35 @@ Halvas, Julia. « Environmental Problems With Space Exploration » 2023.
 United Nations Environment Programme, « Carbone Noir », United Nations Environment Programme, Climate and Clean Air Coalition, 2025, https://www.unep.org/en/topics/energy/methane/climate-and-clean-air-coalition-ccac 
 
 United Nations Environment Programme, Safeguarding Space: Environmental Issues, Risks and Responsibilities. United Nations Environment Programme, 2025, https://doi.org/10.59117/20.500.11822/49056
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var page = document.querySelector(".main-container");
+  var entete = document.getElementById("header");
+  if (page && entete) page.prepend(entete);
+});
+</script>
+
+<div id="visionneuse"><img src="" alt=""></div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var vue = document.getElementById("visionneuse");
+  var grande = vue.querySelector("img");
+
+  document.querySelectorAll(".main-container img").forEach(function (img) {
+    img.addEventListener("click", function () {
+      grande.src = img.src;
+      grande.alt = img.alt;
+      vue.classList.add("ouverte");
+    });
+  });
+
+  vue.addEventListener("click", function () {
+    vue.classList.remove("ouverte");
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") vue.classList.remove("ouverte");
+  });
+});
+</script>
