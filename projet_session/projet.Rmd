@@ -1,16 +1,16 @@
-<div class="banniere">
-  <img src="Images/space.jpg" alt="La Terre vue depuis l'espace">
-</div>
-
 ---
 title: "L'impact environnemental des activités spatiales"
 author: "Elsa Vigneron"
-date: "Decembre 11, 2026"
+date: "December 11, 2026"
 output:
   html_document:
     toc: true
     toc_depth: 2
+    toc_float:
+      collapsed: false
+      smooth_scroll: true
     number_sections: true
+    self_contained: true
 ---
 
 <style>
@@ -81,6 +81,69 @@ a:hover {
   text-decoration: underline;
 }
 
+/* Couleurs du sommaire */
+#TOC.tocify {
+  background-color: #302820;
+  border: 1px solid #9A7658;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+#TOC .list-group-item {
+  background-color: #302820;
+  color: #B7C9D9;
+  border: none;
+}
+
+#TOC .list-group-item:hover,
+#TOC .list-group-item:focus {
+  background-color: #302820;
+  color: #C6A77B;
+}
+
+#TOC .list-group-item.active,
+#TOC .list-group-item.active:hover,
+#TOC .list-group-item.active:focus {
+  background-color: #9A7658;
+  color: #101C2C;
+}
+
+/* Bannière */
+#header {
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px 40px;
+  margin: 15px 0 30px;
+  border-radius: 8px;
+  background-image: linear-gradient(rgba(16,28,44,0.1), rgba(16,28,44,0.9)),
+    url("Images/.jpg");
+  background-size: cover;
+  background-position: center;
+}
+#header h1.title {
+  color: #E8E5DF;
+  border: none;
+  margin: 0 0 8px;
+  padding: 0;
+}
+#header h4 {
+  color: #E8E5DF;
+}
+
+/* Le sommaire commence sous la bannière */
+@media (min-width: 768px) {
+  .main-container > .row,
+  .main-container > .row-fluid { display: flex; }
+  #TOC.tocify {
+    position: sticky !important;
+    top: 15px;
+    width: 100% !important;
+    margin: 0;
+  }
+}
+
 </style>
 
 # Introduction
@@ -103,7 +166,6 @@ Pour la revue de littérature, j’ai principalement utilisé Consensus. Je lui 
 
 # Collecte des données et méthodologie
 
-## Space Industry Emissions Tracker
 Les données recueillies proviennent du Space Industry Emissions Tracker, accessible sur le site Orbital Emissions Tracker . Il s’agit d’une base de données développée par des chercheurs de l’University College London qui permet d’explorer les émissions produites par les lancements de fusées et par le retour des objets spatiaux dans l’atmosphère, ainsi que les différents types de polluants. Les données recueillies remontent jusqu’à 1957, l’année du lancement du premier satellite en orbite. L’objectif de cette collecte de données est d’identifier des émissions polluantes associées aux activités spatiales et de mieux comprendre les conséquences de leur développement sur l’environnement.
 
 Pour accéder à cette base de données, j’ai fait une recherche Google avec les mots clés « emissions tracker space » et je suis tombée dessus. Après avoir consulté les différentes fonctionnalités du site, je me suis dirigée vers la section « Launch Emissions Tracker », consacrée aux émissions produites par les lancements de fusées. 
@@ -133,9 +195,11 @@ Ainsi, J'ai donc créé un quatrième graphique comparatif en transformant les v
 ![Comparaison des trois indicateurs](Images/graphique_global.png)
 
 # Analyse des résultats
-L’analyse principale porte sur six années, de 2020 à 2025. Durant cette période, le nombre de lancements spatiaux recensés est passé de 8 en 2020 à 22 en 2025, ce qui représente une augmentation de 175%. Cette évolution témoigne d’une croissance importante des activités spatiales au cours de cette période. 
-Parallèlement, les émissions de CO2 sont passées de 23,24 kt à 109,15 kt, soit une augmentation d'environ 369,66 %. Les émissions de carbone noir ont également connu une hausse importante, passant de 0,19 kt à 0,83 kt, ce qui représente une augmentation d'environ 336,84 %.
-En comparant ces indicateurs et en observant le graphique de comparaison des trois indicateurs, on constate que les émissions de CO2 et de carbone noir ont progressé plus rapidement que le nombre de lancements. Ces résultats vont dans le sens de mon hypothèse de départ selon laquelle le développement des activités spatiales contribue à augmenter certaines émissions polluantes dans l’atmosphère. Toutefois, la hausse des émissions ne signifie pas nécessairement que chaque fusée est devenue plus polluante, elle peut aussi s’expliquer par les différentes caractéristiques des fusées et des carburants utilisés. 
+L’analyse principale porte sur six années, de 2020 à 2025. Durant cette période, le nombre de lancements spatiaux recensés est passé de 113 en 2020 à 329 en 2025, ce qui représente une augmentation d'environ 191,2 %. Cette évolution témoigne d’une croissance importante des activités spatiales au cours de cette période. 
+Parallèlement, les émissions de CO2 sont passées de 23,24 kt à 109,15 kt, soit une augmentation d'environ 369,7 %. Les émissions de carbone noir ont également connu une hausse importante, passant de 0,19 kt à 0,83 kt, ce qui représente une augmentation d'environ 336,8 %.
+En comparant ces indicateurs et en observant le graphique de comparaison des trois indicateurs, on constate que les émissions de CO2 et de carbone noir ont progressé plus rapidement que le nombre de lancements. On remarque également que les émissions moyennes par lancement ont augmenté au cours de la période étudiée. Le CO₂ moyen par lancement est passé de 0,21 kt à 0,33 kt, tandis que le carbone noir moyen par lancement est passé de 0,00168 kt à 0,00252 kt.
+
+Ces résultats vont dans le sens de mon hypothèse de départ selon laquelle le développement des activités spatiales contribue à augmenter certaines émissions polluantes dans l’atmosphère. Toutefois, la hausse des émissions ne signifie pas nécessairement que chaque fusée est devenue plus polluante, elle peut aussi s’expliquer par les différentes caractéristiques des fusées et des carburants utilisés. 
 
 # Discussion
 Pour mes choix, j’ai privilégié des outils accessibles et relativement simples d’utilisation, que je connaissais déjà pour la plupart. Mon objectif était de pouvoir réaliser les différentes étapes de la recherche de manière autonome, en comprenant les manipulations que je faisais. J’ai donc accordé une importance particulière à la facilité d’utilisation, à l’accessibilité des outils, ainsi qu’à leur capacité à répondre aux besoins spécifiques de chaque étape de mon travail. 
@@ -150,7 +214,7 @@ J’ai choisi d’utiliser Excel car c’est un outil que je connais déjà. Il 
 L’utilisation de R Markdown pour créer le résultat final représente donc un défi pour moi. Cet outil m’a permis de rassembler le texte, les données, le code et les graphiques dans un même document, tout en permettant une transparence et une reproductibilité. 
 
 ## Intelligence artificielle 
-J’ai utilisé trois outils d’IA (Consensus, Anara et ChatGPT) mais pour des raisons différentes. ChatGPT, dans un premier temps, m’a aidé à clarifier ma problématique et à lisser ma rédaction. Il m’a également aidé pour la conception finale du fichier R Markdown, ayant rencontré quelques difficultés pour regrouper toutes les pièces du puzzle de ma recherche. Ensuite, Consensus m’a permis de trouver des articles scientifiques pertinents en rapport avec mon sujet. Enfin, Anara m’a aidé à les trier et à les consulter facilement. 
+J’ai utilisé trois outils d’IA (Consensus, Anara et ChatGPT) mais pour des raisons différentes. ChatGPT, dans un premier temps, m’a aidé à clarifier ma problématique et à lisser ma rédaction. Il m’a également aidé pour la conception finale du fichier R Markdown, ayant rencontré quelques difficultés pour regrouper toutes les pièces du puzzle de ma recherche et savoir précisémment comment coder mes idées de personnalisation. Ensuite, Consensus m’a permis de trouver des articles scientifiques pertinents en rapport avec mon sujet. Enfin, Anara m’a aidé à les trier et à les consulter facilement. 
 Je tiens à préciser que ces outils ont facilité mon travail, mais n’ont pas remplacé ma réflexion. J’ai moi-même choisi mes articles et vérifié les informations. 
 
 ## Accessibilité et complémentarité 
