@@ -59,6 +59,7 @@ h1 {
 h2, h3 {
   color: #9A7658;
   border-bottom: none;
+  padding-bottom: 10px;
 }
 
 /* Texte justifié */
@@ -86,13 +87,15 @@ Depuis le lancement du satellite Spoutnik en 1957 par l’URSS, une vive course 
 Dans quelle mesure l'augmentation des lancements spatiaux contribue-t-elle à l'augmentation des émissions de polluants dans l'atmosphère terrestre ? 
 
 ## Revue de littérature
-Cette question étudie un paradoxe : alors que les activités spatiales visent notamment à faire progresser les connaissances humaines, elles contribuent, dans le même temps, à la dégradation de notre environnement. La littérature scientifique confirme ce paradoxe. Brown et al. (2024, p 1), ont dressé le premier inventaire mondial des émissions stratosphériques des lancements de fusées de 2019, recensant notamment les rejets de CO2, de carbone noir et d’oxydes d’azote. Leurs conclusions alertent sur le fait que des lancements fréquents et soutenus pourraient remettre en question certains acquis du Protocole de Montréal sur la couche d’ozone. De plus, la rentrée atmosphérique des satellites et des débris spatiaux constitue une deuxième source de pollution encore mal documentée. Flamm et al. (2024, p 140) montrent que la pratique émergente du « désorbitage » qui a pour but de créer un « espace propre » transfère en réalité la pollution vers la moyenne atmosphère, un problème peu étudié qu’il appelle « atmosphere blindness ». Ils soulignent également l’injustice environnementale planétaire du phénomène, étant donné que les satellites proviennent presque seulement de puissances du Nord global. Ce constat est repris par le rapport du Programme des Nations Unies pour l’Environnement (2025) selon lequel 800 à 5000 tonnes de corps de fusées et d’engins spatiaux réentrent dans l’atmosphère chaque année. Enfin, des travaux synthétiques rappellent que le carbone noir émis en stratosphère, où il piège la chaleur, serait environ 500 fois plus réchauffant que s’il restait dans les couches inférieures de l’atmosphère (Halvas, 2023). Ces études convergent ainsi vers l’hypothèse d’une contribution croissante des activités spatiales à la pollution atmosphérique, tout en montrant que les données restent partielles et que la régulation de ces émissions demeure difficile à mettre en œuvre. 
+Cette question étudie un paradoxe : alors que les activités spatiales visent notamment à faire progresser les connaissances humaines, elles contribuent, dans le même temps, à la dégradation de notre environnement. 
+
+La littérature scientifique confirme ce paradoxe. Brown et al. (2024, p 1), ont dressé le premier inventaire mondial des émissions stratosphériques des lancements de fusées de 2019, recensant notamment les rejets de CO2, de carbone noir et d’oxydes d’azote. Leurs conclusions alertent sur le fait que des lancements fréquents et soutenus pourraient remettre en question certains acquis du Protocole de Montréal sur la couche d’ozone. De plus, la rentrée atmosphérique des satellites et des débris spatiaux constitue une deuxième source de pollution encore mal documentée. Flamm et al. (2024, p 140) montrent que la pratique émergente du « désorbitage » qui a pour but de créer un « espace propre » transfère en réalité la pollution vers la moyenne atmosphère, un problème peu étudié qu’ils appellent « atmosphere blindness ». Ils soulignent également l’injustice environnementale planétaire du phénomène, étant donné que les satellites proviennent presque seulement de puissances du Nord global. Ce constat est repris par le rapport du Programme des Nations Unies pour l’Environnement (2025) selon lequel 800 à 5000 tonnes de corps de fusées et d’engins spatiaux réentrent dans l’atmosphère chaque année. Enfin, des travaux synthétiques rappellent que le carbone noir émis en stratosphère, où il piège la chaleur, serait environ 500 fois plus réchauffant que s’il restait dans les couches inférieures de l’atmosphère (Halvas, 2023). Ces études convergent ainsi vers l’hypothèse d’une contribution croissante des activités spatiales à la pollution atmosphérique, tout en montrant que les données restent partielles et que la régulation de ces émissions demeure difficile à mettre en œuvre. 
 
 ## Hypothèse
 L’augmentation des activités spatiales, notamment la multiplication des lancements de fusées et des satellites, contribue à accroître les émissions de polluants dans l’atmosphère terrestre. Si cette croissance se poursuit, les conséquences environnementales pourraient devenir de plus en plus importantes, notamment concernant la qualité de l’atmosphère et la couche d’ozone. 
 
 ## Outils numériques utilisés
-Pour la revue de littérature, j’ai principalement utilisé Consensus. Je lui ai demandé de me trouver des articles de recherche en rapport avec ma question et ait moi-même effectué un tri pour les choisir. Je me suis également aidé de Google Scholar. J’ai choisi ces deux outils tout d’abord pour leur simplicité d’utilisation, mais aussi pour leur efficacité. J’ai ensuite téléchargé les articles retenus sur Anara pour pouvoir gérer facilement leur organisation et en obtenir les points communs importants. 
+Pour la revue de littérature, j’ai principalement utilisé Consensus. Je lui ai demandé de me trouver des articles de recherche en rapport avec ma question et ai moi-même effectué un tri pour les choisir. Je me suis également aidé de Google Scholar. J’ai choisi ces deux outils tout d’abord pour leur simplicité d’utilisation, mais aussi pour leur efficacité. J’ai ensuite téléchargé les articles retenus sur Anara pour pouvoir gérer facilement leur organisation et en obtenir les points communs importants. 
 
 # Collecte des données et méthodologie
 
@@ -100,23 +103,43 @@ Pour la revue de littérature, j’ai principalement utilisé Consensus. Je lui 
 Les données recueillies proviennent du Space Industry Emissions Tracker, accessible sur le site Orbital Emissions Tracker . Il s’agit d’une base de données développée par des chercheurs de l’University College London qui permet d’explorer les émissions produites par les lancements de fusées et par le retour des objets spatiaux dans l’atmosphère, ainsi que les différents types de polluants. Les données recueillies remontent jusqu’à 1957, l’année du lancement du premier satellite en orbite. L’objectif de cette collecte de données est d’identifier des émissions polluantes associées aux activités spatiales et de mieux comprendre les conséquences de leur développement sur l’environnement.
 
 Pour accéder à cette base de données, j’ai fait une recherche Google avec les mots clés « emissions tracker space » et je suis tombée dessus. Après avoir consulté les différentes fonctionnalités du site, je me suis dirigée vers la section « Launch Emissions Tracker », consacrée aux émissions produites par les lancements de fusées. 
-J’ai d’abord exploré les données historiques disponibles depuis 1957 pour obtenir une vue d’ensemble. J’ai notamment relevé quelques données des années 1980 pour observer les premières évolutions. J'ai ensuite choisi de concentrer mon analyse sur la période 2020-2025 afin d'étudier plus précisément l'évolution récente des lancements et des émissions qui leur sont associées. Pour chaque année, j'ai relevé le nombre de lancements ainsi que les émissions de dioxyde de carbone (CO₂) et de carbone noir (BC) , exprimées en kilotonnes (kt). J'ai retenu ces deux polluants parce qu'ils contribuent au réchauffement de l'atmosphère, bien que leurs effets et leurs mécanismes soient différents. 
+J’ai d’abord exploré les données historiques disponibles depuis 1957 pour obtenir une vue d’ensemble. J'ai ensuite choisi de concentrer mon analyse sur la période 2020-2025 afin d'étudier plus précisément l'évolution récente des lancements et des émissions qui leur sont associées. Pour chaque année, j'ai relevé le nombre de lancements ainsi que les émissions de dioxyde de carbone (CO₂) et de carbone noir (BC) , exprimées en kilotonnes (kt). J'ai retenu ces deux polluants parce qu'ils contribuent au réchauffement de l'atmosphère, bien que leurs effets et leurs mécanismes soient différents. 
 J’ai consulté les informations de la plateforme et j’ai retranscrit manuellement les données retenues dans un tableau Excel, en organisant les informations par années. J’ai ensuite rajouté deux colonnes pour calculer les émissions moyennes de CO2 et de carbone noir par lancement. Ces calculs ont été réalisés en divisant les émissions annuelles de chaque polluant par le nombre de lancements correspondant.
 
-![Données recueillies](images/chiffres.png)
+![Données recueillies](Images/chiffres.png)
 
 ## Création des graphiques
 J'ai également utilisé Excel pour produire trois graphiques distincts représentant l'évolution du nombre de lancements, des émissions de CO₂ et des émissions de carbone noir. Cette première visualisation m'a permis d'observer les tendances de chaque indicateur. Toutefois, puisque les données ne sont pas exprimées dans les mêmes unités et ne présentent pas les mêmes ordres de grandeur, je me suis rendue compte que leur comparaison directe était difficile. 
 Ainsi, J'ai donc créé un quatrième graphique comparatif en transformant les valeurs des trois indicateurs en indices. Pour cela, j'ai fixé leur valeur de départ à 100 pour l'année 2020. Cette méthode m'a permis de comparer leur évolution relative jusqu'en 2025.
 
+### Évolution du nombre de lancements spatiaux
+
+![Évolution du nombre de lancements spatiaux](Images/graphique_lancements.png)
+
+### Évolution des émissions de CO₂
+
+![Évolution des émissions de CO₂](Images/graphique_co2.png)
+
+### Évolution des émissions de carbone noir
+
+![Évolution des émissions de carbone noir](Images/graphique_BC.png)
+
+### Comparaison des trois indicateurs
+
+![Comparaison des trois indicateurs](Images/graphique_global.png)
+
 # Analyse des résultats
 L’analyse principale porte sur six années, de 2020 à 2025. Durant cette période, le nombre de lancements spatiaux recensés est passé de 8 en 2020 à 22 en 2025, ce qui représente une augmentation de 175%. Cette évolution témoigne d’une croissance importante des activités spatiales au cours de cette période. 
 Parallèlement, les émissions de CO2 sont passées de 23,24 kt à 109,15 kt, soit une augmentation d'environ 369,66 %. Les émissions de carbone noir ont également connu une hausse importante, passant de 0,19 kt à 0,83 kt, ce qui représente une augmentation d'environ 336,84 %.
-En comparant ces indicateurs et en observant le graphique 4, on constate que les émissions de CO2 et de carbone noir ont progressé plus rapidement que le nombre de lancements. Ces résultants vont dans le sens de mon hypothèse de départ selon laquelle le développement des activités spatiales contribue à augmenter certaines émissions polluantes dans l’atmosphère. Toutefois, la hausse des émissions ne signifie pas nécessairement que chaque fusée est devenue plus polluante, elle peut aussi s’expliquer par les différentes caractéristiques des fusées et des carburants utilisés. 
+En comparant ces indicateurs et en observant le graphique de comparaison des trois indicateurs, on constate que les émissions de CO2 et de carbone noir ont progressé plus rapidement que le nombre de lancements. Ces résultats vont dans le sens de mon hypothèse de départ selon laquelle le développement des activités spatiales contribue à augmenter certaines émissions polluantes dans l’atmosphère. Toutefois, la hausse des émissions ne signifie pas nécessairement que chaque fusée est devenue plus polluante, elle peut aussi s’expliquer par les différentes caractéristiques des fusées et des carburants utilisés. 
 
 # Discussion
 Pour mes choix, j’ai privilégié des outils accessibles et relativement simples d’utilisation, que je connaissais déjà pour la plupart. Mon objectif était de pouvoir réaliser les différentes étapes de la recherche de manière autonome, en comprenant les manipulations que je faisais. J’ai donc accordé une importance particulière à la facilité d’utilisation, à l’accessibilité des outils, ainsi qu’à leur capacité à répondre aux besoins spécifiques de chaque étape de mon travail. 
 Mes choix reposent également sur une volonté de transparence et de reproductibilité. Il me semblait important de pouvoir expliquer les différentes étapes de ma démarche, depuis la recherche documentaire, jusqu’au traitement des données. Toutefois, certains de mes outils possèdent des limites, notamment ceux qui reposent sur des manipulations manuelles. 
+
+## Comparaison des critères de sélection
+
+![Comparaison des critères de sélection](Images/outils.png)
 
 ## Simplicité et transparence  
 J’ai choisi d’utiliser Excel car c’est un outil que je connais déjà. Il est accessible et efficace pour réaliser des tableaux et des graphiques, mais je suis consciente que la manipulation manuelle et les calculs dans les cellules rendent la démarche moins facilement reproductible qu’un script R. 
@@ -128,11 +151,12 @@ Je tiens à préciser que ces outils ont facilité mon travail, mais n’ont pas
 
 ## Accessibilité et complémentarité 
 J’ai privilégié des outils faciles à prendre en main et gratuits (ou avec une version gratuite). La compatibilité entre les outils a aussi été importante dans ma démarche. Par exemple, les données relevées sur le Space Industry Emissions Tracker ont pu être retranscrites dans Excel, puis intégrées à mon document R. Cela m’a permis d’utiliser différents outils de manière complémentaire. 
-Enfin, la communauté d’utilisateurs et la popularité des outils en sciences sociales constituent également des critères intéressants. Des outils comme Google Scholar, Excel et R sont très utilisés dans le milieu universitaire, ce qui facilite l’accès aux ressources pour apprendre à les utiliser. A l’inverse, d’autres outils plus récents disposent d’une communauté plus limitée, ce qui limite plus leur prise en main. 
+Enfin, la communauté d’utilisateurs et la popularité des outils en sciences sociales constituent également des critères intéressants. Des outils comme Google Scholar, Excel et R sont très utilisés dans le milieu universitaire, ce qui facilite l’accès aux ressources pour apprendre à les utiliser. A l’inverse, d’autres outils plus récents disposent d’une communauté plus restreinte, ce qui limite plus leur prise en main. 
 
 # Conclusion
 Cette recherche m’a permis d’examiner les conséquences environnementales du développement des activités spatiales, en m’intéressant spécifiquement aux émissions atmosphériques produites par les lancements de fusées. Les données recueillies entre 2020 et 2025 présentent une augmentation importante des émissions de CO2 et de carbone noir, qui ont progressé plus rapidement que le nombre de lancements. Cette conclusion va dans le sens de mon hypothèse de départ. 
 Les résultats mettent en évidence que le développement des activités spatiales a d’importantes conséquences sur l’environnement terrestre. L’exploration spatiale et les technologies créées occupent une place de plus en plus importante dans nos sociétés, mais leurs effets environnementaux méritent davantage d’attention. Toutefois, l’analyse repose sur une période relativement courte et sur les données de Space Industry Emissions Tracker, ce qui ne permet pas de faire un lien de causalité entre l’augmentation de nombre de lancements et celle des émissions. D’autres facteurs, tels que les types de fusées et leurs carburants auraient pu apporter des informations plus précises. 
+
 Finalement, ce travail m’a permis de mettre en pratique différents outils pour réaliser ma recherche, passant de la recherche documentaire, à l’analyse de données puis à leur présentation. J’ai également été amenée à réfléchir sur les avantages et limites de chaque outil, notamment sur la question de transparence et de reproductibilité.
 Pour mes travaux futurs, je prendrai en compte ces caractéristiques dans mes choix d’outils, de manière à rendre ma recherche plus transparente et donc plus utile pour les sciences sociales.   
 
