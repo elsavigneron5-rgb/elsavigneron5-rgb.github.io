@@ -1,3 +1,7 @@
+<div class="banniere">
+  <img src="Images/space.jpg" alt="La Terre vue depuis l'espace">
+</div>
+
 ---
 title: "L'impact environnemental des activités spatiales"
 author: "Elsa Vigneron"
